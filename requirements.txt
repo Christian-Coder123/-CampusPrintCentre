@@ -1,0 +1,12 @@
+# Campus Print Centre is a PHP + Android project, not a Python project.
+# This file documents system requirements; Gradle resolves Android libraries.
+
+# Backend
+# PHP 7.4 or newer with PDO, pdo_mysql, and fileinfo extensions
+# MySQL or MariaDB
+
+# Android build
+# JDK 25 (Gradle toolchain; see gradle/gradle-daemon-jvm.properties)
+# Android SDK Platform 36 (compile SDK)
+# Android Gradle Plugin 9.5.3
+# Android libraries are declared in gradle/libs.versions.toml and app/build.gradle.kts.
